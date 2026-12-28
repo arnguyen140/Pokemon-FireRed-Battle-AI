@@ -39,3 +39,5 @@ Progress:
 11/24/23: AI can currently do single battles (apart from tutorial battle), but there is no double battle support for the AI (yet).
 
 6/28/24: AI can play the tutorial battle.
+
+7/7/25: AI beat the champion, finishing the main story.
