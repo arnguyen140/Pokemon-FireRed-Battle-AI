@@ -36,6 +36,7 @@ How to use:
 - The AI will stop once the overworld appears again, allowing you to take control again
 
 Progress:
+
 <br />
 11/24/23: AI can currently do single battles (apart from tutorial battle), but there is no double battle support for the AI (yet).
 
