@@ -5,8 +5,8 @@ An AI that takes control of battles (single battles for now) in the game Pokemon
 Requirements:
 - Pokemon FireRed ROM (not provided)
 - GBA emulator (VisualBoyAdvance was used in testing)
-- Tesseract OCR
-  - After installing Tesseract, paste the traineddata file into tessdata folder
+- Tesseract OCR to read text
+  - After installing Tesseract, paste the traineddata file (which contains my OCR model for reading Pokemon FireRed text) into tessdata folder
 - Node.js and npm
 - Install Pokemon Showdown Damage Calculator --> https://github.com/smogon/damage-calc
 
