@@ -1,9 +1,10 @@
 # PokemonFireRedBattleAI
 
-An AI that takes control of battles (single battles for now) in the game Pokemon FireRed. No code came from LLMs like ChatGPT, Gemini, or Claude.
+An AI that takes control of battles (single battles for now) in the game Pokemon FireRed. No code came from LLMs like ChatGPT, Gemini, or Claude. The AI was created and tested on Windows.
 
 Requirements:
-- Play Pokemon FireRed on a Windows computer
+- Pokemon FireRed ROM
+- VisualBoyAdvance (GBA emulator)
 - Tesseract OCR
   - After installing Tesseract, paste the traineddata file into tessdata folder
 - Node.js and npm
