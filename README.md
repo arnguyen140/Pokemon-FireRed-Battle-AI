@@ -4,7 +4,7 @@ An AI that takes control of battles (single battles for now) in the game Pokemon
 
 Requirements:
 - Pokemon FireRed ROM (not provided)
-- VisualBoyAdvance (GBA emulator, not provided)
+- GBA emulator (VisualBoyAdvance was used in testing)
 - Tesseract OCR
   - After installing Tesseract, paste the traineddata file into tessdata folder
 - Node.js and npm
