@@ -29,6 +29,7 @@ Packages:
 - win32gui
 
 How to use:
+- The "PokemonFireRedAI" folder contains the code to run the AI
 - Set in-game text speed to medium or slow otherwise AI won't work
 - Run "FireRedBattleAI.py" (ideally while you're scrolling through the trainer dialogue in the overworld) before "Trainer XYZ would like to battle!" appears
 - Continue to press through the dialogue until the screen turns black and you enter the battle environment
