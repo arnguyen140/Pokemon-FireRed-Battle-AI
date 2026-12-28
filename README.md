@@ -9,7 +9,7 @@ Requirements:
 - Node.js and npm
 - Install Pokemon Showdown Damage Calculator --> https://github.com/smogon/damage-calc
 
-Packages (pip install):
+Packages:
 - re
 - cv2
 - mss
