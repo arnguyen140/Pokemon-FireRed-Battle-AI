@@ -1,6 +1,6 @@
 # PokemonFireRedBattleAI
 
-An AI that takes control of battles (single battles for now) in the game Pokemon FireRed. No code came from LLMs like ChatGPT, Gemini, or Claude. The AI was created and tested on Windows.
+An AI that takes control of battles (single battles for now) in the game Pokemon FireRed. The AI was created and tested on Windows. No code came from LLMs like ChatGPT, Gemini, or Claude.
 
 Requirements:
 - Pokemon FireRed ROM (not provided)
